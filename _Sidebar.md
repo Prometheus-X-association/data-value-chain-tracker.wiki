@@ -21,5 +21,4 @@ In order to grasp the full scope of the DVCT, we recommend you visit the pages i
 ---
 Project
 
-- [Maintenance](./Maintenance)
 - [Design document](https://github.com/Prometheus-X-association/data-value-chain-tracker/blob/main/docs/design-document.md)

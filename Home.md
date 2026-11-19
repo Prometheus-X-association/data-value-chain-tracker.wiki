@@ -18,7 +18,6 @@ To understand DVCT fully, we recommend reading the pages in this order:
 - [Security Model](./Security-Model)
 - [API Reference](./API-Reference)
 - [Testing](./Testing)
-- [Maintenance](./Maintenance)
 
 ## Quick start
 
