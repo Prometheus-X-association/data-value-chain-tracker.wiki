@@ -3,6 +3,7 @@ Welcome to the Prometheus-X Data Value Chain Tracker Wiki!
 In order to grasp the full scope of the DVCT, we recommend you visit the pages in the following order:
 
 - [Overview](./Overview)
+- [Benefits](./Benefits)
 - [Getting started](./Getting-Started)
 - [Configuration](./Configuration)
     - [Organization registry](./Configuration#organization-registry)

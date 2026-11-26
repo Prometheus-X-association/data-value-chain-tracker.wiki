@@ -7,6 +7,7 @@ DVCT works alongside the other Prometheus-X building blocks: the [Dataspace Conn
 To understand DVCT fully, we recommend reading the pages in this order:
 
 - [Overview](./Overview)
+- [Benefits](./Benefits)
 - [Getting started](./Getting-Started)
 - [Configuration](./Configuration)
 - [Data Exchange Integration](./Data-Exchange-Integration)
